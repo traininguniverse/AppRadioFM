@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radio FM</string>
+    <string name="add_station">Dodaj stację</string>
+    <string name="add_station_title">Dodaj nową stację</string>
+    <string name="station_name">Nazwa stacji</string>
+    <string name="stream_url">URL strumienia</string>
+    <string name="save_station">Zapisz stację</string>
+    <string name="play_station">Odtwórz</string>
+    <string name="delete_station">Usuń</string>
+    <string name="stop_playback">Zatrzymaj</string>
+    <string name="empty_list_message">Brak stacji radiowych.\n\nNaciśnij przycisk + aby dodać pierwszą stację.</string>
+    <string name="url_example">Przykład: http://stream.example.com:8000/radio</string>
+</resources>
+
